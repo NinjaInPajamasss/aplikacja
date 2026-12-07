@@ -1,7 +1,6 @@
 import streamlit as st
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
-import numpy as np
 
 st.set_page_config(page_title="Kreator Świętego Mikołaja", page_icon="🎅", layout="centered")
 
